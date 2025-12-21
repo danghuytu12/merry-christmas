@@ -109,11 +109,12 @@ function createGift() {
   gift.style.top = '-50px';
 
   const messages = [
-    '🎁 Chúc mừng! Bạn nhận được một điều ước',
-    '🎄 Giáng sinh an lành!',
-    '⭐ Năm mới hạnh phúc!',
-    '🎅 Ho Ho Ho! Quà từ ông già Noel',
-  ];
+  '🎄 Chúc chị một mùa Giáng Sinh an lành, ấm áp và tràn đầy niềm vui!',
+  '✨ Chúc chị Giáng Sinh hạnh phúc, mọi điều tốt đẹp luôn bên chị!',
+  '🎅 Giáng Sinh đến rồi, chúc chị thật nhiều sức khỏe và bình an!',
+  '🎁 Chúc chị một mùa Noel ấm áp bên gia đình và những người thân yêu!',
+];
+
 
   gift.addEventListener('click', () => {
     const popup = document.createElement('div');
